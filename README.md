@@ -4,7 +4,7 @@ A lightweight Python web application for discovering and identifying devices on 
 
 The scanner combines an IPv4 `/24` ping sweep with the operating system's ARP table, then enriches discovered devices with hostname lookups, vendor hints, and ping-based link-quality estimates. A browser dashboard makes the results easier to inspect, filter, label, and use during embedded-system development and debugging.
 
-![Hardware-Friendly Network Scanner](assets/network-scanner-banner.jpg)
+![Hardware-Friendly Network Scanner](network-scanner-banner.jpg)
 
 > **Authorized use only:** Scan only networks you own or have explicit permission to assess. The scanner sends ICMP echo requests to addresses on the local subnet.
 
